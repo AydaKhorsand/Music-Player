@@ -1,0 +1,45 @@
+.music-player {
+	margin-left: 600px;
+	background-color: #3c3c3c;
+	border-radius: 12px;
+	overflow: hidden;
+	padding: 8px;
+    width: 18vw;
+}
+.music-player .song-card {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+}
+.music-player img {
+    width: 100%;
+	height: 250px;
+    height: auto;
+}
+.music-player h2 {
+	font-size: 19px;
+	font-weight: bold;
+}
+.music-player span {
+	font-weight: 100;
+}
+.music-bar {
+	width: 100%;
+	display: flex;
+	justify-content: space-between;
+	margin-top: 8px;
+}
+input[type="range"] {
+	width: 70%;
+}
+
+.my-playlist {
+    margin-top: 20px;
+}
+#playlist li {
+	padding: 5px;
+}
+#playlist li:hover {
+	background-color: #9292923b;
+    cursor: pointer;
+}

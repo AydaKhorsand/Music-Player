@@ -1,45 +1,235 @@
-.music-player {
-	margin-left: 600px;
-	background-color: #3c3c3c;
-	border-radius: 12px;
-	overflow: hidden;
-	padding: 8px;
-    width: 18vw;
+.container {
+	width: 95%;
+	margin: 0 auto;
 }
-.music-player .song-card {
+.section-container {
+	width: 75%;
+	margin: 0 auto;
+}
+/* Toolbar */
+.toolbar {
+	position: fixed;
+	left: 0;
+	background: linear-gradient(to right, #121212, #210c2d);
+	width: 20vw;
+	height: 100vh;
+	
+}
+.toolbar ul {
+	padding: 30px 0 0 35px;
+}
+.toolbar ul li {
+	color: #875d9e;
+	margin-left: 20px;
+	padding: 10px;
+	cursor: pointer;
+}
+.toolbar h3 {
+	/* margin: 10px 0; */
+}
+.toolbar ul li:hover {
+	border-radius: 7px;
+	border-right: 7px solid #fff;
+	color: #fff;
+}
+.my-profile {
+	/* border-bottom: 2px solid #fff; */
+	box-shadow: 0 1px 2px #875d9e;
+	display: flex;
+	padding: 16px;
+}
+.my-profile img {
+	width: 25%;
+	border-radius: 50%;
+}
+.my-profile .user {
 	display: flex;
 	flex-direction: column;
-	align-items: center;
+	gap: 5px;
+	padding: 10px 0 0 20px;
 }
-.music-player img {
-    width: 100%;
-	height: 250px;
-    height: auto;
-}
-.music-player h2 {
-	font-size: 19px;
+.my-profile .user {
 	font-weight: bold;
 }
-.music-player span {
-	font-weight: 100;
-}
-.music-bar {
-	width: 100%;
-	display: flex;
-	justify-content: space-between;
-	margin-top: 8px;
-}
-input[type="range"] {
-	width: 70%;
+.my-profile .user button {
+	padding: 5px;
+	border: 1px solid #fff;
+	border-radius: 3px;
+	font-size: 0.75rem;
 }
 
-.my-playlist {
-    margin-top: 20px;
+.aoudio-sec {
+	width: 80vw;
+	height: 90vh;
+	position: fixed;
+	right: 0;
+}
+/* Bottom Navbar */
+.seek-bar {
+	background: linear-gradient(to top, #121212, #2b0d3b);
+	width: 100%;
+	position: fixed;
+	bottom: 0;
+	height: 10vh;
+}
+.seek {
+	display: flex;
+	justify-content: space-between;
+	padding: 10px 0px;
+}
+.song-detail {
+	display: flex;
+	align-items: center;
+}
+.song-detail img {
+	margin-right: 10px;
+	border-radius: 5px;
+}
+.seek .music-bar {
+	width: 70%;
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+.seek .music-bar input {
+	width: 70%;
+	cursor: pointer;
+}
+.seek i {
+	font-size: 1.8rem;
+}
+.song-detail img {
+	width: 50px;
+	height: 50px;
+}
+
+/* Music Section */
+.music-section {
+	display: flex;
+	flex-direction: column;
+	height: 100%;
+}
+.music-player {
+	width: 50%;
+}
+/* .my-playlist {
+	width: 50%;
+	height: 350px;
+	box-shadow: inset 0px -30px 20px #4b4b4b;
+	overflow: auto;
+} */
+.music-list {
+	width: 75%;
+	display: flex;
+	flex-direction: column;
+}
+.controlls .controll-btn {
+	width: 60%;
+	display: flex;
+	justify-content: center;
+	margin-top: 10px;
+}
+.controll-btn button {
+	font-size: 3px;
+}
+.controlls img {
+	width: 60%;
+	height: 340px;
+	border-radius: 15px;
+}
+.song-card {
+	margin-bottom: 10px;
+}
+.song-card h2 {
+	margin-top: 10px;
+}
+.song-card h2, .song-card span {
+	font-size: 2rem;
+  	font-weight: 700;
+}
+.song-profile {
+	width: 100%;
+	height: 30%;
+}
+.song-profile img {
+	width: 50%;
+	float: right;
+	height: 100%;
+}
+.shadow-card {
+	height: inherit;
+	width: 65%;
+	/* background-color: rgba(27, 27, 27, 0.7); */
+	position: absolute;
+	backdrop-filter: blur(5px);
+	background: linear-gradient(to right, rgba(27, 27, 27, 0.9) 20%,rgba(27, 27, 27, 0.7) 70%, rgba(27, 27, 27, 0));
+	padding: 50px 50px;
+}
+
+
+/* Music Section */
+.musics {
+	padding:7px 0 0 16px;
+	height: 70%;
+}
+.trendings {
+	height: 50%;
+}
+.trendings .trend-title h4 {
+	font-weight: 300;
+}
+.trendings .trend-title h2 {
+	font-weight: bold;
+	font-size: 1.4rem;
+}
+.trend-musics {
+	display: flex;
+	width: 150%;
+	overflow: auto;
+}
+.trend-musics .trend-card {
+	margin-left: 7px;
+	width: 250px;
+}
+.trend-musics .trend-card img {
+	border-radius: 10px;
+	height: 130px;
+	width: 90%;
+	cursor: pointer;
+}
+.trend-musics .trend-card h4 {
+	margin-top: 5px;
+}
+.trend-musics .trend-card span {
+	font-weight: 300;
+}
+
+/* Playlist Styles */
+.playlist {
+	display: flex;
+	padding-top: 30px;
+	height: 50%;
+}
+.playlist section {
+	width: 50%;
+}
+.music-list {
+	overflow: auto;
+	scrollbar-width: none;
+}
+.playlist h3 {
+	font-weight: bold;
+	font-size: 1.4rem;
 }
 #playlist li {
-	padding: 5px;
+	padding: 7px;
+	border-radius: 6px;
 }
 #playlist li:hover {
 	background-color: #9292923b;
     cursor: pointer;
+}
+#playlist li i {
+	float: right;
+	font-size: 1.5rem;
 }
